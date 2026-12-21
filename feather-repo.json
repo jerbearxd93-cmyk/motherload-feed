@@ -9,24 +9,24 @@
       "developerName": "Motherload",
       "subtitle": "Dig for ore on Mars",
       "localizedDescription": "A portrait mining game set under the surface of Mars. Fly your pod through a tile-based mine stretching from the surface to 7,000 feet, drill sideways and down, haul ore and artifacts up to the Mineral Processor, and spend the profits on drill, hull, engine, fuel tank, radiator and cargo bay upgrades. Gas pockets, lava and fall damage all cost hull, and Mr. Natas keeps talking the deeper you go. His guardian is waiting at the bottom of the mine.",
-      "version": "1.0.11",
-      "versionDate": "2026-12-15T01:55:07Z",
-      "date": "2026-12-15T01:55:07Z",
+      "version": "1.0.15",
+      "versionDate": "2026-12-21T04:28:50Z",
+      "date": "2026-12-21T04:28:50Z",
       "versionDescription": "Unsigned build from GitHub Actions (macos-15, XcodeGen, iOS 16.0+). Sign it with Feather or AltStore before installing.",
       "downloadURL": "https://github.com/jerbearxd93-cmyk/motherload-feed/releases/download/latest/Motherload.ipa",
-      "size": 224636,
+      "size": 571025,
       "minOSVersion": "16.0",
       "tintColor": "#FF8C1A",
       "category": "games",
       "versions": [
         {
-          "version": "1.0.11",
-          "versionDate": "2026-12-15T01:55:07Z",
+          "version": "1.0.15",
+          "versionDate": "2026-12-21T04:28:50Z",
           "versionDescription": "Unsigned build from GitHub Actions (macos-15, XcodeGen, iOS 16.0+). Sign it with Feather or AltStore before installing.",
           "downloadURL": "https://github.com/jerbearxd93-cmyk/motherload-feed/releases/download/latest/Motherload.ipa",
-          "size": 224636,
+          "size": 571025,
           "minOSVersion": "16.0",
-          "date": "2026-12-15T01:55:07Z"
+          "date": "2026-12-21T04:28:50Z"
         }
       ],
       "iconURL": "https://raw.githubusercontent.com/jerbearxd93-cmyk/motherload-feed/main/icon.png"
