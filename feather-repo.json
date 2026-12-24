@@ -9,24 +9,24 @@
       "developerName": "Motherload",
       "subtitle": "Dig for ore on Mars",
       "localizedDescription": "A portrait mining game set under the surface of Mars. Fly your pod through a tile-based mine stretching 10,000 feet down, drill sideways and down, haul ore, artifacts and buried treasure up to the Mineral Processor, and spend the profits on drill, hull, engine, fuel tank, radiator and cargo bay upgrades. Gas pockets, lava, hard landings and an empty tank all cost hull, and Mr. Natas keeps talking the deeper you go. His guardian is waiting at the bottom of the mine.",
-      "version": "1.0.167",
-      "versionDate": "2026-12-24T15:15:51Z",
-      "date": "2026-12-24T15:15:51Z",
+      "version": "1.0.168",
+      "versionDate": "2026-12-24T16:28:04Z",
+      "date": "2026-12-24T16:28:04Z",
       "versionDescription": "Unsigned build from GitHub Actions (macos-15, XcodeGen, iOS 16.0+). Feather or AltStore signs it with your own certificate when installing.",
       "downloadURL": "https://github.com/jerbearxd93-cmyk/motherload-feed/releases/download/latest/Motherload.ipa",
-      "size": 9799457,
+      "size": 9792389,
       "minOSVersion": "16.0",
       "tintColor": "#FF8C1A",
       "category": "games",
       "versions": [
         {
-          "version": "1.0.167",
-          "versionDate": "2026-12-24T15:15:51Z",
+          "version": "1.0.168",
+          "versionDate": "2026-12-24T16:28:04Z",
           "versionDescription": "Unsigned build from GitHub Actions (macos-15, XcodeGen, iOS 16.0+). Feather or AltStore signs it with your own certificate when installing.",
           "downloadURL": "https://github.com/jerbearxd93-cmyk/motherload-feed/releases/download/latest/Motherload.ipa",
-          "size": 9799457,
+          "size": 9792389,
           "minOSVersion": "16.0",
-          "date": "2026-12-24T15:15:51Z"
+          "date": "2026-12-24T16:28:04Z"
         }
       ],
       "iconURL": "https://raw.githubusercontent.com/jerbearxd93-cmyk/motherload-feed/main/icon.png"
